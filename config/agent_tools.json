@@ -1,0 +1,125 @@
+[
+  {
+    "name": "find_emergency_vets",
+    "description": "Find 24x7 veterinary clinics near a location in Bengaluru",
+    "parameters": {
+      "location_area": {
+        "type": "string",
+        "description": "Bengaluru area or neighborhood such as Koramangala or Indiranagar"
+      },
+      "latitude": {
+        "type": "number",
+        "description": "Latitude coordinate"
+      },
+      "longitude": {
+        "type": "number",
+        "description": "Longitude coordinate"
+      }
+    },
+    "elasticsearch_query": {
+      "index": "bengaluru-pet-rescue",
+      "body": {
+        "query": {
+          "bool": {
+            "must": [
+              { "term": { "type": "veterinary_clinic" } },
+              { "term": { "emergency_available": true } }
+            ],
+            "filter": {
+              "geo_distance": {
+                "distance": "10km",
+                "location.geo_point": {
+                  "lat": "{{latitude}}",
+                  "lon": "{{longitude}}"
+                }
+              }
+            }
+          }
+        },
+        "sort": [
+          {
+            "_geo_distance": {
+              "location.geo_point": {
+                "lat": "{{latitude}}",
+                "lon": "{{longitude}}"
+              },
+              "order": "asc",
+              "unit": "km"
+            }
+          }
+        ],
+        "size": 5
+      }
+    }
+  },
+  {
+    "name": "search_adoptable_pets",
+    "description": "Search for adoptable pets that match user preferences",
+    "parameters": {
+      "animal_type": {
+        "type": "string",
+        "description": "Type of animal such as dog or cat"
+      },
+      "size": {
+        "type": "string",
+        "description": "Preferred size such as small, medium, or large"
+      },
+      "age_category": {
+        "type": "string",
+        "description": "Preferred age category such as puppy, adult, or senior"
+      },
+      "temperament": {
+        "type": "string",
+        "description": "Desired temperament such as calm, playful, or friendly"
+      }
+    },
+    "elasticsearch_query": {
+      "index": "bengaluru-pet-rescue",
+      "body": {
+        "query": {
+          "bool": {
+            "must": [
+              { "term": { "type": "adoptable_pet" } }
+            ],
+            "filter": [
+              { "term": { "animal_type": "{{animal_type}}" } },
+              { "term": { "size": "{{size}}" } },
+              { "term": { "age_category": "{{age_category}}" } }
+            ],
+            "should": [
+              { "term": { "temperament": "{{temperament}}" } },
+              { "match": { "description": "{{temperament}}" } }
+            ]
+          }
+        },
+        "size": 5
+      }
+    }
+  },
+  {
+    "name": "find_rescuers",
+    "description": "Find rescue volunteers by Bengaluru service area",
+    "parameters": {
+      "area": {
+        "type": "string",
+        "description": "Bengaluru area needing rescue help"
+      }
+    },
+    "elasticsearch_query": {
+      "index": "bengaluru-pet-rescue",
+      "body": {
+        "query": {
+          "bool": {
+            "must": [
+              { "term": { "type": "rescue_volunteer" } }
+            ],
+            "should": [
+              { "term": { "service_areas": "{{area}}" } }
+            ]
+          }
+        },
+        "size": 5
+      }
+    }
+  }
+]

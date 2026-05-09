@@ -1,0 +1,283 @@
+{
+  "shelters": [
+    {
+      "id": "shelter-002",
+      "type": "animal_shelter",
+      "name": "Charlie's Animal Rescue Centre",
+      "description": "Sanctuary for rescued farm animals, dogs, and cats with emphasis on senior and special needs animals.",
+      "location": {
+        "lat": 13.0358,
+        "lon": 77.584,
+        "address": "Hennur-Bagalur Road, Near Avalahalli, Bengaluru, Karnataka 560077",
+        "area": "Hennur",
+        "base": null,
+        "geo_point": {
+          "lat": 13.0358,
+          "lon": 77.584
+        }
+      },
+      "contact": {
+        "phone": "+91-80-2846-3982",
+        "whatsapp": null,
+        "email": "info@charliessanctuary.com",
+        "website": "https://www.charliessanctuary.com/",
+        "helpline": null,
+        "emergency": null
+      },
+      "hours": "Visits by appointment only",
+      "services": [
+        "sanctuary",
+        "adoption",
+        "sponsorship"
+      ],
+      "capacity": "150+ animals",
+      "adoption_fee": null,
+      "requirements": null,
+      "current_urgent_needs": [
+        "Monthly sponsors",
+        "Medicines",
+        "Hay and fodder"
+      ],
+      "specialization": "Senior and special needs animals"
+    },
+    {
+      "id": "shelter-001",
+      "type": "animal_shelter",
+      "name": "CUPA (Compassion Unlimited Plus Action)",
+      "description": "Bangalore's oldest animal welfare organization with adoption support and rescue services.",
+      "location": {
+        "lat": 12.9539,
+        "lon": 77.6354,
+        "address": "Sarjapura Road, Near Wipro Campus, Bengaluru, Karnataka 560035",
+        "area": "Sarjapura Road",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9539,
+          "lon": 77.6354
+        }
+      },
+      "contact": {
+        "phone": "+91-80-2658-5858",
+        "whatsapp": null,
+        "email": "adoption@cupabangalore.org",
+        "website": "http://www.cupabangalore.org/",
+        "helpline": null,
+        "emergency": null
+      },
+      "hours": "10 AM - 5 PM (Tue-Sun)",
+      "services": [
+        "adoption",
+        "rescue",
+        "veterinary",
+        "vaccination",
+        "sterilization"
+      ],
+      "capacity": "200+ animals",
+      "adoption_fee": "Rs. 1000-3000",
+      "requirements": "Valid ID, address proof, home visit required",
+      "current_urgent_needs": [
+        "Dog food",
+        "Foster homes",
+        "Volunteers"
+      ],
+      "specialization": null
+    },
+    {
+      "id": "shelter-003",
+      "type": "animal_shelter",
+      "name": "CARE (Canine Assistance and Rescue Effort)",
+      "description": "Dog-focused rescue organization supporting rehabilitation, training, and adoption.",
+      "location": {
+        "lat": 12.9167,
+        "lon": 77.6101,
+        "address": "BTM Layout, Bengaluru, Karnataka",
+        "area": "BTM Layout",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9167,
+          "lon": 77.6101
+        }
+      },
+      "contact": {
+        "phone": "+91-80-4901-4410",
+        "whatsapp": null,
+        "email": "info@carebangalore.org",
+        "website": "https://carebangalore.org/",
+        "helpline": null,
+        "emergency": null
+      },
+      "hours": "11 AM - 6 PM",
+      "services": [
+        "adoption",
+        "rehabilitation",
+        "training"
+      ],
+      "capacity": "80+ animals",
+      "adoption_fee": null,
+      "requirements": null,
+      "current_urgent_needs": [
+        "Foster homes",
+        "Weekend volunteers"
+      ],
+      "specialization": null
+    }
+  ],
+  "volunteers": [
+    {
+      "id": "rescuer-001",
+      "type": "rescue_volunteer",
+      "name": "Priya Sharma - Street Dog Rescue",
+      "description": "Experienced rescuer specializing in injured street dogs across South Bengaluru.",
+      "location": {
+        "lat": 12.9279,
+        "lon": 77.6271,
+        "address": null,
+        "area": "Koramangala",
+        "base": "Koramangala",
+        "geo_point": {
+          "lat": 12.9279,
+          "lon": 77.6271
+        }
+      },
+      "contact": {
+        "phone": "+91-98450-12345",
+        "whatsapp": "+91-98450-12345",
+        "email": null,
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "service_areas": [
+        "Koramangala",
+        "HSR Layout",
+        "BTM Layout",
+        "Jayanagar"
+      ],
+      "availability": "24x7 for emergencies",
+      "specialization": "Street dog rescue, trauma cases",
+      "response_time": "30-60 minutes in service area",
+      "equipment": [
+        "Rescue van",
+        "Cages",
+        "Basic first aid"
+      ]
+    },
+    {
+      "id": "rescuer-002",
+      "type": "rescue_volunteer",
+      "name": "Raj Kumar - Cat Rescue Network",
+      "description": "Cat rescue specialist handling scared and feral cats in North Bengaluru.",
+      "location": {
+        "lat": 13.0359,
+        "lon": 77.5971,
+        "address": null,
+        "area": "Hebbal",
+        "base": "Hebbal",
+        "geo_point": {
+          "lat": 13.0359,
+          "lon": 77.5971
+        }
+      },
+      "contact": {
+        "phone": "+91-99020-67890",
+        "whatsapp": "+91-99020-67890",
+        "email": null,
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "service_areas": [
+        "Hebbal",
+        "Yelahanka",
+        "Hennur",
+        "Manyata Tech Park"
+      ],
+      "availability": "9 AM - 10 PM",
+      "specialization": "Cat rescue, feral cats, TNR",
+      "response_time": "1-2 hours",
+      "equipment": [
+        "Cat traps",
+        "Carriers",
+        "Protective gear"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "resource-001",
+      "type": "emergency_resource",
+      "name": "CUPA Emergency Helpline",
+      "description": "24x7 emergency helpline for rescue support, abuse reporting, and urgent medical advice.",
+      "location": {
+        "lat": 12.9539,
+        "lon": 77.6354,
+        "address": null,
+        "area": "Sarjapura Road",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9539,
+          "lon": 77.6354
+        }
+      },
+      "contact": {
+        "phone": null,
+        "whatsapp": "+91-99000-25155",
+        "email": null,
+        "website": null,
+        "helpline": "080-2658-5858",
+        "emergency": null
+      },
+      "services": [
+        "Emergency rescue",
+        "Abuse reporting",
+        "Medical advice",
+        "Ambulance dispatch"
+      ],
+      "coverage": "All of Bangalore",
+      "hours": "24x7",
+      "response_time": "30-90 minutes depending on location",
+      "cost": null,
+      "languages": [
+        "English",
+        "Kannada",
+        "Hindi"
+      ]
+    },
+    {
+      "id": "resource-002",
+      "type": "emergency_resource",
+      "name": "Karnataka SPCA Ambulance",
+      "description": "Free animal ambulance service equipped for emergency transport and basic critical support.",
+      "location": {
+        "lat": 12.9716,
+        "lon": 77.5946,
+        "address": null,
+        "area": "Indiranagar",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9716,
+          "lon": 77.5946
+        }
+      },
+      "contact": {
+        "phone": "080-2287-3873",
+        "whatsapp": null,
+        "email": null,
+        "website": null,
+        "helpline": null,
+        "emergency": "099001-10101"
+      },
+      "services": [
+        "Emergency transport",
+        "Critical care",
+        "Post-surgery transport"
+      ],
+      "coverage": "Bangalore city limits",
+      "hours": "24x7",
+      "response_time": "45-90 minutes",
+      "cost": "Free service, donations welcome",
+      "languages": []
+    }
+  ],
+  "summary": "Urgent Rescue Resources Summary for Bengaluru:\n\nMost Urgent Needs:\n1. Immediate Support Requirements\n- Foster homes (needed across multiple shelters)\n- Volunteers (especially for weekend shifts)\n- Dog and animal food supplies\n\n2. Emergency Rescue Contacts\n- CUPA Emergency Helpline: +91-99000-25155 (24x7)\n   - Covers all of Bangalore\n   - Provides emergency rescue, abuse reporting, medical advice\n   - Response time: 30-90 minutes\n\n3. Critical Shelter Needs\n- Charlie's Animal Rescue Centre:\n  * Urgent needs: Monthly sponsors, medicines, hay and fodder\n  * Specializes in senior and special needs animals\n\n4. Specialized Rescue Volunteers\n- Priya Sharma (Street Dog Rescue):\n  * Covers Koramangala, HSR Layout, BTM Layout\n  * 24x7 emergency response\n  * Specializes in injured street dogs\n\n- Raj Kumar (Cat Rescue Network):\n  * Covers Hebbal, Yelahanka, Hennur\n  * Specializes in feral cat rescue and TNR\n\n5. Emergency Transport\n- Karnataka SPCA Ambulance: 099001-10101\n  * Free emergency animal transport\n  *"
+}

@@ -1,0 +1,67 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "refresh_interval": "5s"
+  },
+  "mappings": {
+    "properties": {
+      "id": { "type": "keyword" },
+      "type": { "type": "keyword" },
+      "name": {
+        "type": "text",
+        "fields": {
+          "keyword": { "type": "keyword" }
+        }
+      },
+      "description": { "type": "text" },
+      "location": {
+        "properties": {
+          "lat": { "type": "float" },
+          "lon": { "type": "float" },
+          "geo_point": { "type": "geo_point" },
+          "address": { "type": "text" },
+          "area": { "type": "keyword" },
+          "base": { "type": "keyword" }
+        }
+      },
+      "contact": {
+        "properties": {
+          "phone": { "type": "keyword" },
+          "whatsapp": { "type": "keyword" },
+          "email": { "type": "keyword" },
+          "website": { "type": "keyword" },
+          "helpline": { "type": "keyword" },
+          "emergency": { "type": "keyword" }
+        }
+      },
+      "emergency_available": { "type": "boolean" },
+      "hours": { "type": "text" },
+      "services": { "type": "keyword" },
+      "rating": { "type": "float" },
+      "animal_type": { "type": "keyword" },
+      "breed": { "type": "keyword" },
+      "age_years": { "type": "float" },
+      "age_category": { "type": "keyword" },
+      "gender": { "type": "keyword" },
+      "size": { "type": "keyword" },
+      "temperament": { "type": "keyword" },
+      "medical_status": {
+        "properties": {
+          "vaccinated": { "type": "boolean" },
+          "sterilized": { "type": "boolean" },
+          "health": { "type": "keyword" },
+          "special_needs": { "type": "text" }
+        }
+      },
+      "shelter_id": { "type": "keyword" },
+      "shelter_name": { "type": "keyword" },
+      "service_areas": { "type": "keyword" },
+      "urgent": { "type": "boolean" },
+      "urgent_reason": { "type": "text" },
+      "languages": { "type": "keyword" },
+      "source": { "type": "keyword" },
+      "verified": { "type": "boolean" }
+    }
+  }
+}

@@ -1,0 +1,628 @@
+[
+  {
+    "id": "vet-001",
+    "type": "veterinary_clinic",
+    "name": "Cessna Lifeline Veterinary Hospital",
+    "description": "24x7 emergency veterinary hospital with ambulance service, surgical facilities, and ICU. Expert in trauma care and critical cases.",
+    "location": {
+      "lat": 12.9352,
+      "lon": 77.6245,
+      "geo_point": { "lat": 12.9352, "lon": 77.6245 },
+      "address": "16th Main Rd, Koramangala 6th Block, Bengaluru, Karnataka 560095",
+      "area": "Koramangala"
+    },
+    "contact": {
+      "phone": "+91-80-4151-5555",
+      "whatsapp": "+91-98860-12345",
+      "email": "emergency@cessnalifeline.com"
+    },
+    "hours": "24x7",
+    "services": ["emergency", "surgery", "icu", "ambulance", "imaging"],
+    "emergency_available": true,
+    "languages": ["English", "Kannada", "Hindi"],
+    "rating": 4.7,
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "vet-002",
+    "type": "veterinary_clinic",
+    "name": "KARUNA Animal Hospital",
+    "description": "Comprehensive veterinary care with focus on preventive medicine. 24x7 emergency services with modern diagnostics.",
+    "location": {
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "geo_point": { "lat": 12.9716, "lon": 77.5946 },
+      "address": "100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038",
+      "area": "Indiranagar"
+    },
+    "contact": {
+      "phone": "+91-80-2520-5050",
+      "whatsapp": "+91-99860-54321",
+      "email": "care@karunavet.in"
+    },
+    "hours": "24x7",
+    "services": ["emergency", "preventive_care", "vaccination", "surgery", "dental"],
+    "emergency_available": true,
+    "languages": ["English", "Kannada", "Tamil"],
+    "rating": 4.5,
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "vet-003",
+    "type": "veterinary_clinic",
+    "name": "Whiskers N Paws Veterinary Clinic",
+    "description": "Specialized in small animals and exotic pets with emergency care available on call.",
+    "location": {
+      "lat": 12.9081,
+      "lon": 77.5858,
+      "geo_point": { "lat": 12.9081, "lon": 77.5858 },
+      "address": "24th Main, JP Nagar 2nd Phase, Bengaluru, Karnataka 560078",
+      "area": "JP Nagar"
+    },
+    "contact": {
+      "phone": "+91-80-2659-8877",
+      "whatsapp": "+91-97400-11223"
+    },
+    "hours": "9 AM - 9 PM, Emergency on-call",
+    "services": ["general_care", "emergency", "grooming", "boarding"],
+    "emergency_available": true,
+    "languages": ["English", "Kannada"],
+    "rating": 4.3,
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "vet-004",
+    "type": "veterinary_clinic",
+    "name": "Paws & Claws Veterinary Clinic",
+    "description": "Full-service veterinary clinic with in-house laboratory and emergency on-call support.",
+    "location": {
+      "lat": 12.9698,
+      "lon": 77.75,
+      "geo_point": { "lat": 12.9698, "lon": 77.75 },
+      "address": "Whitefield Main Road, Whitefield, Bengaluru, Karnataka 560066",
+      "area": "Whitefield"
+    },
+    "contact": {
+      "phone": "+91-80-2845-6789",
+      "email": "care@pawsclawsvet.com"
+    },
+    "hours": "8 AM - 8 PM (Mon-Sat), Emergency on-call",
+    "services": ["general_care", "laboratory", "vaccination", "grooming"],
+    "emergency_available": true,
+    "languages": ["English", "Hindi"],
+    "rating": 4.4,
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "vet-005",
+    "type": "veterinary_clinic",
+    "name": "Vetzone Pet Clinic",
+    "description": "Modern veterinary facility specializing in exotic pets and birds with 24x7 emergency support.",
+    "location": {
+      "lat": 13.0189,
+      "lon": 77.5653,
+      "geo_point": { "lat": 13.0189, "lon": 77.5653 },
+      "address": "Mekhri Circle, Sadashiva Nagar, Bengaluru, Karnataka 560080",
+      "area": "Sadashiva Nagar"
+    },
+    "contact": {
+      "phone": "+91-80-2361-4455",
+      "whatsapp": "+91-98800-33221"
+    },
+    "hours": "9 AM - 9 PM, Emergency 24x7",
+    "services": ["exotic_pets", "birds", "emergency", "surgery"],
+    "emergency_available": true,
+    "specialization": "Exotic animals and avian care",
+    "languages": ["English", "Kannada", "Tamil"],
+    "rating": 4.6,
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "shelter-001",
+    "type": "animal_shelter",
+    "name": "CUPA (Compassion Unlimited Plus Action)",
+    "description": "Bangalore's oldest animal welfare organization with adoption support and rescue services.",
+    "location": {
+      "lat": 12.9539,
+      "lon": 77.6354,
+      "geo_point": { "lat": 12.9539, "lon": 77.6354 },
+      "address": "Sarjapura Road, Near Wipro Campus, Bengaluru, Karnataka 560035",
+      "area": "Sarjapura Road"
+    },
+    "contact": {
+      "phone": "+91-80-2658-5858",
+      "email": "adoption@cupabangalore.org",
+      "website": "http://www.cupabangalore.org/"
+    },
+    "hours": "10 AM - 5 PM (Tue-Sun)",
+    "services": ["adoption", "rescue", "veterinary", "vaccination", "sterilization"],
+    "capacity": "200+ animals",
+    "adoption_fee": "Rs. 1000-3000",
+    "requirements": "Valid ID, address proof, home visit required",
+    "current_urgent_needs": ["Dog food", "Foster homes", "Volunteers"],
+    "source": "cupa_website",
+    "verified": true
+  },
+  {
+    "id": "shelter-002",
+    "type": "animal_shelter",
+    "name": "Charlie's Animal Rescue Centre",
+    "description": "Sanctuary for rescued farm animals, dogs, and cats with emphasis on senior and special needs animals.",
+    "location": {
+      "lat": 13.0358,
+      "lon": 77.584,
+      "geo_point": { "lat": 13.0358, "lon": 77.584 },
+      "address": "Hennur-Bagalur Road, Near Avalahalli, Bengaluru, Karnataka 560077",
+      "area": "Hennur"
+    },
+    "contact": {
+      "phone": "+91-80-2846-3982",
+      "email": "info@charliessanctuary.com",
+      "website": "https://www.charliessanctuary.com/"
+    },
+    "hours": "Visits by appointment only",
+    "services": ["sanctuary", "adoption", "sponsorship"],
+    "capacity": "150+ animals",
+    "specialization": "Senior and special needs animals",
+    "current_urgent_needs": ["Monthly sponsors", "Medicines", "Hay and fodder"],
+    "source": "charlies_website",
+    "verified": true
+  },
+  {
+    "id": "shelter-003",
+    "type": "animal_shelter",
+    "name": "CARE (Canine Assistance and Rescue Effort)",
+    "description": "Dog-focused rescue organization supporting rehabilitation, training, and adoption.",
+    "location": {
+      "lat": 12.9167,
+      "lon": 77.6101,
+      "geo_point": { "lat": 12.9167, "lon": 77.6101 },
+      "address": "BTM Layout, Bengaluru, Karnataka",
+      "area": "BTM Layout"
+    },
+    "contact": {
+      "phone": "+91-80-4901-4410",
+      "email": "info@carebangalore.org",
+      "website": "https://carebangalore.org/"
+    },
+    "hours": "11 AM - 6 PM",
+    "services": ["adoption", "rehabilitation", "training"],
+    "capacity": "80+ animals",
+    "current_urgent_needs": ["Foster homes", "Weekend volunteers"],
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "pet-001",
+    "type": "adoptable_pet",
+    "name": "Bruno",
+    "description": "Calm and gentle indie dog. House-trained, great with kids, and very loyal. Perfect for apartment-adjacent family living.",
+    "location": {
+      "lat": 12.9539,
+      "lon": 77.6354,
+      "geo_point": { "lat": 12.9539, "lon": 77.6354 },
+      "area": "Sarjapura Road"
+    },
+    "contact": "+91-80-2658-5858",
+    "animal_type": "dog",
+    "breed": "Indian Pariah (Indie)",
+    "age_years": 3,
+    "age_category": "adult",
+    "gender": "male",
+    "size": "medium",
+    "temperament": ["calm", "friendly", "loyal", "good_with_children"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "excellent",
+      "special_needs": false
+    },
+    "shelter_id": "shelter-001",
+    "shelter_name": "CUPA",
+    "adoption_fee": "Rs. 1500",
+    "available_since": "2025-03-15",
+    "ideal_home": "Apartment or family home with regular walks",
+    "source": "cupa_website",
+    "verified": true
+  },
+  {
+    "id": "pet-002",
+    "type": "adoptable_pet",
+    "name": "Bella",
+    "description": "Energetic and playful Labrador mix puppy who needs an active home with room to grow.",
+    "location": {
+      "lat": 12.9539,
+      "lon": 77.6354,
+      "geo_point": { "lat": 12.9539, "lon": 77.6354 },
+      "area": "Sarjapura Road"
+    },
+    "contact": "+91-80-2658-5858",
+    "animal_type": "dog",
+    "breed": "Labrador Retriever Mix",
+    "age_years": 1,
+    "age_category": "puppy",
+    "gender": "female",
+    "size": "large",
+    "temperament": ["energetic", "playful", "social", "trainable"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": false,
+      "health": "excellent",
+      "special_needs": false
+    },
+    "shelter_id": "shelter-001",
+    "shelter_name": "CUPA",
+    "adoption_fee": "Rs. 2000",
+    "available_since": "2025-04-01",
+    "ideal_home": "Active family with outdoor space",
+    "source": "cupa_website",
+    "verified": true
+  },
+  {
+    "id": "pet-003",
+    "type": "adoptable_pet",
+    "name": "Whiskers",
+    "description": "Independent but affectionate cat who loves sunny windowsills and quiet companionship.",
+    "location": {
+      "lat": 13.0358,
+      "lon": 77.584,
+      "geo_point": { "lat": 13.0358, "lon": 77.584 },
+      "area": "Hennur"
+    },
+    "contact": "+91-80-2846-3982",
+    "animal_type": "cat",
+    "breed": "Domestic Short Hair",
+    "age_years": 2,
+    "age_category": "adult",
+    "gender": "male",
+    "size": "small",
+    "temperament": ["independent", "quiet", "affectionate", "low_energy"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "excellent",
+      "special_needs": false
+    },
+    "shelter_id": "shelter-002",
+    "shelter_name": "Charlie's Animal Rescue Centre",
+    "adoption_fee": "Rs. 1000",
+    "available_since": "2025-02-20",
+    "ideal_home": "Quiet apartment home",
+    "source": "charlies_website",
+    "verified": true
+  },
+  {
+    "id": "pet-004",
+    "type": "adoptable_pet",
+    "name": "Rocky",
+    "description": "Mature and well-behaved German Shepherd mix with a calm, protective nature.",
+    "location": {
+      "lat": 12.9539,
+      "lon": 77.6354,
+      "geo_point": { "lat": 12.9539, "lon": 77.6354 },
+      "area": "Sarjapura Road"
+    },
+    "contact": "+91-80-2658-5858",
+    "animal_type": "dog",
+    "breed": "German Shepherd Mix",
+    "age_years": 5,
+    "age_category": "senior",
+    "gender": "male",
+    "size": "large",
+    "temperament": ["protective", "loyal", "calm", "trained"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "good",
+      "special_needs": "Mild arthritis, needs joint supplements"
+    },
+    "shelter_id": "shelter-001",
+    "shelter_name": "CUPA",
+    "adoption_fee": "Rs. 1000",
+    "available_since": "2025-04-20",
+    "ideal_home": "Experienced dog owner with yard",
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "pet-005",
+    "type": "adoptable_pet",
+    "name": "Lily",
+    "description": "Sweet and gentle Beagle that loves long walks and would thrive with an active family.",
+    "location": {
+      "lat": 13.0358,
+      "lon": 77.584,
+      "geo_point": { "lat": 13.0358, "lon": 77.584 },
+      "area": "Hennur"
+    },
+    "contact": "+91-80-2846-3982",
+    "animal_type": "dog",
+    "breed": "Beagle",
+    "age_years": 4,
+    "age_category": "adult",
+    "gender": "female",
+    "size": "medium",
+    "temperament": ["friendly", "curious", "gentle", "social"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "excellent",
+      "special_needs": false
+    },
+    "shelter_id": "shelter-002",
+    "shelter_name": "Charlie's Animal Rescue Centre",
+    "adoption_fee": "Rs. 2500",
+    "available_since": "2025-03-10",
+    "ideal_home": "Active family with time for training",
+    "source": "charlies_website",
+    "verified": true
+  },
+  {
+    "id": "pet-006",
+    "type": "adoptable_pet",
+    "name": "Milo",
+    "description": "Friendly Golden Retriever who loves children and does well in social family environments.",
+    "location": {
+      "lat": 12.9539,
+      "lon": 77.6354,
+      "geo_point": { "lat": 12.9539, "lon": 77.6354 },
+      "area": "Sarjapura Road"
+    },
+    "contact": "+91-80-2658-5858",
+    "animal_type": "dog",
+    "breed": "Golden Retriever",
+    "age_years": 2,
+    "age_category": "adult",
+    "gender": "male",
+    "size": "large",
+    "temperament": ["friendly", "gentle", "playful", "obedient"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "excellent",
+      "special_needs": false
+    },
+    "shelter_id": "shelter-001",
+    "shelter_name": "CUPA",
+    "adoption_fee": "Rs. 3000",
+    "available_since": "2025-05-01",
+    "ideal_home": "Family with space and active routine",
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "pet-007",
+    "type": "adoptable_pet",
+    "name": "Shadow",
+    "description": "Elegant Persian cat with a very calm temperament and strong fit for quiet indoor homes.",
+    "location": {
+      "lat": 13.0358,
+      "lon": 77.584,
+      "geo_point": { "lat": 13.0358, "lon": 77.584 },
+      "area": "Hennur"
+    },
+    "contact": "+91-80-2846-3982",
+    "animal_type": "cat",
+    "breed": "Persian Cat",
+    "age_years": 3,
+    "age_category": "adult",
+    "gender": "female",
+    "size": "small",
+    "temperament": ["calm", "affectionate", "quiet", "independent"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "good",
+      "special_needs": "Requires daily brushing and grooming"
+    },
+    "shelter_id": "shelter-002",
+    "shelter_name": "Charlie's Animal Rescue Centre",
+    "adoption_fee": "Rs. 2500",
+    "available_since": "2025-04-15",
+    "ideal_home": "Quiet home with commitment to grooming",
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "pet-008",
+    "type": "adoptable_pet",
+    "name": "Max",
+    "description": "Wise and gentle senior indie. Very low-maintenance and perfect for someone looking for a calm companion.",
+    "location": {
+      "lat": 12.9539,
+      "lon": 77.6354,
+      "geo_point": { "lat": 12.9539, "lon": 77.6354 },
+      "area": "Sarjapura Road"
+    },
+    "contact": "+91-80-2658-5858",
+    "animal_type": "dog",
+    "breed": "Indian Pariah (Indie)",
+    "age_years": 6,
+    "age_category": "senior",
+    "gender": "male",
+    "size": "medium",
+    "temperament": ["calm", "gentle", "independent", "low_energy"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "good",
+      "special_needs": "Minor dental issues, otherwise healthy"
+    },
+    "shelter_id": "shelter-001",
+    "shelter_name": "CUPA",
+    "adoption_fee": "Rs. 500",
+    "available_since": "2023-06-10",
+    "ideal_home": "Quiet apartment or low-activity home",
+    "urgent": true,
+    "urgent_reason": "Long-term shelter resident, needs loving home",
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "pet-009",
+    "type": "adoptable_pet",
+    "name": "Daisy",
+    "description": "Small and affectionate Pomeranian mix who adapts well to apartment living and loves attention.",
+    "location": {
+      "lat": 13.0358,
+      "lon": 77.584,
+      "geo_point": { "lat": 13.0358, "lon": 77.584 },
+      "area": "Hennur"
+    },
+    "contact": "+91-80-2846-3982",
+    "animal_type": "dog",
+    "breed": "Pomeranian Mix",
+    "age_years": 1.5,
+    "age_category": "puppy",
+    "gender": "female",
+    "size": "small",
+    "temperament": ["playful", "affectionate", "social", "adaptable"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": false,
+      "health": "excellent",
+      "special_needs": false
+    },
+    "shelter_id": "shelter-002",
+    "shelter_name": "Charlie's Animal Rescue Centre",
+    "adoption_fee": "Rs. 2000",
+    "available_since": "2025-04-25",
+    "ideal_home": "Apartment-friendly home with time for play",
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "pet-010",
+    "type": "adoptable_pet",
+    "name": "Charlie",
+    "description": "Gentle senior Labrador with a patient temperament and a strong fit for families seeking a calm companion.",
+    "location": {
+      "lat": 12.9167,
+      "lon": 77.6101,
+      "geo_point": { "lat": 12.9167, "lon": 77.6101 },
+      "area": "BTM Layout"
+    },
+    "contact": "+91-80-4901-4410",
+    "animal_type": "dog",
+    "breed": "Labrador Retriever",
+    "age_years": 7,
+    "age_category": "senior",
+    "gender": "male",
+    "size": "large",
+    "temperament": ["gentle", "patient", "friendly", "calm"],
+    "medical_status": {
+      "vaccinated": true,
+      "sterilized": true,
+      "health": "good",
+      "special_needs": "Hip dysplasia, needs gentle exercise"
+    },
+    "shelter_id": "shelter-003",
+    "shelter_name": "CARE",
+    "adoption_fee": "Rs. 1200",
+    "available_since": "2025-01-15",
+    "ideal_home": "Patient family with moderate space",
+    "urgent": true,
+    "urgent_reason": "Senior dog needs retirement home",
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "rescuer-001",
+    "type": "rescue_volunteer",
+    "name": "Priya Sharma - Street Dog Rescue",
+    "description": "Experienced rescuer specializing in injured street dogs across South Bengaluru.",
+    "location": {
+      "lat": 12.9279,
+      "lon": 77.6271,
+      "geo_point": { "lat": 12.9279, "lon": 77.6271 },
+      "base": "Koramangala",
+      "area": "Koramangala"
+    },
+    "contact": {
+      "phone": "+91-98450-12345",
+      "whatsapp": "+91-98450-12345"
+    },
+    "service_areas": ["Koramangala", "HSR Layout", "BTM Layout", "Jayanagar"],
+    "availability": "24x7 for emergencies",
+    "specialization": "Street dog rescue, trauma cases",
+    "response_time": "30-60 minutes in service area",
+    "equipment": ["Rescue van", "Cages", "Basic first aid"],
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "rescuer-002",
+    "type": "rescue_volunteer",
+    "name": "Raj Kumar - Cat Rescue Network",
+    "description": "Cat rescue specialist handling scared and feral cats in North Bengaluru.",
+    "location": {
+      "lat": 13.0359,
+      "lon": 77.5971,
+      "geo_point": { "lat": 13.0359, "lon": 77.5971 },
+      "base": "Hebbal",
+      "area": "Hebbal"
+    },
+    "contact": {
+      "phone": "+91-99020-67890",
+      "whatsapp": "+91-99020-67890"
+    },
+    "service_areas": ["Hebbal", "Yelahanka", "Hennur", "Manyata Tech Park"],
+    "availability": "9 AM - 10 PM",
+    "specialization": "Cat rescue, feral cats, TNR",
+    "response_time": "1-2 hours",
+    "equipment": ["Cat traps", "Carriers", "Protective gear"],
+    "source": "manual",
+    "verified": true
+  },
+  {
+    "id": "resource-001",
+    "type": "emergency_resource",
+    "name": "CUPA Emergency Helpline",
+    "description": "24x7 emergency helpline for rescue support, abuse reporting, and urgent medical advice.",
+    "location": {
+      "lat": 12.9539,
+      "lon": 77.6354,
+      "geo_point": { "lat": 12.9539, "lon": 77.6354 },
+      "area": "Sarjapura Road"
+    },
+    "contact": {
+      "helpline": "080-2658-5858",
+      "whatsapp": "+91-99000-25155"
+    },
+    "services": ["Emergency rescue", "Abuse reporting", "Medical advice", "Ambulance dispatch"],
+    "coverage": "All of Bangalore",
+    "hours": "24x7",
+    "response_time": "30-90 minutes depending on location",
+    "languages": ["English", "Kannada", "Hindi"],
+    "source": "cupa_website",
+    "verified": true
+  },
+  {
+    "id": "resource-002",
+    "type": "emergency_resource",
+    "name": "Karnataka SPCA Ambulance",
+    "description": "Free animal ambulance service equipped for emergency transport and basic critical support.",
+    "location": {
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "geo_point": { "lat": 12.9716, "lon": 77.5946 },
+      "area": "Indiranagar"
+    },
+    "contact": {
+      "phone": "080-2287-3873",
+      "emergency": "099001-10101"
+    },
+    "services": ["Emergency transport", "Critical care", "Post-surgery transport"],
+    "coverage": "Bangalore city limits",
+    "hours": "24x7",
+    "cost": "Free service, donations welcome",
+    "response_time": "45-90 minutes",
+    "source": "manual",
+    "verified": true
+  }
+]

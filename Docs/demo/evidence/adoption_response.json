@@ -1,0 +1,157 @@
+{
+  "session_id": "664414d4-95b8-4b04-aa72-fa3239f19081",
+  "flow": "adoption",
+  "response": "Hey there, Bengaluru pet lover! \ud83d\udc36 I've got some wonderful potential furry companions for you to consider:\n\n\ud83d\udc15 Match #1: Max (Senior Indie)\nPerfect for: Someone seeking a low-maintenance, calm companion\n\u2022 6-year-old gentle senior dog\n\u2022 Super calm and independent\n\u2022 Ideal for quiet apartments\n\u2022 Minor dental issues, but otherwise healthy\n\u2022 Urgent adoption needed - he's been waiting long at the shelter\n\u2022 Adoption fee: Just Rs. 500\n\n\ud83d\udc15 Match #2: Bruno (Adult Indie)\nPerfect for: Families wanting a loyal, kid-friendly dog\n\u2022 3-year-old friendly indie\n\u2022 House-trained and great with children\n\u2022 Excellent health\n\u2022 Suits apartment or family home\n\u2022 Loves regular walks\n\u2022 Adoption fee: Rs. 1,500\n\n\ud83d\udc15 Match #3: Lily (Beagle)\nPerfect for: Active families who enjoy outdoor adventures\n\u2022 4-year-old friendly Beagle\n\u2022 Loves long walks\n\u2022 Social and curious temperament\n\u2022 Excellent health\n\u2022 Needs an active family committed to training\n\u2022 Adoption fee: Rs. 2,500\n\nAll three match your request for a medium-sized, calm dog. Each has unique qualities, so consider your lifestyle an",
+  "pets": [
+    {
+      "id": "pet-008",
+      "type": "adoptable_pet",
+      "name": "Max",
+      "description": "Wise and gentle senior indie. Very low-maintenance and perfect for someone looking for a calm companion.",
+      "location": {
+        "lat": 12.9539,
+        "lon": 77.6354,
+        "address": null,
+        "area": "Sarjapura Road",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9539,
+          "lon": 77.6354
+        }
+      },
+      "contact": {
+        "phone": "+91-80-2658-5858",
+        "whatsapp": null,
+        "email": null,
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "animal_type": "dog",
+      "breed": "Indian Pariah (Indie)",
+      "age_years": 6.0,
+      "age_category": "senior",
+      "gender": "male",
+      "size": "medium",
+      "temperament": [
+        "calm",
+        "gentle",
+        "independent",
+        "low_energy"
+      ],
+      "medical_status": {
+        "vaccinated": true,
+        "sterilized": true,
+        "health": "good",
+        "special_needs": "Minor dental issues, otherwise healthy"
+      },
+      "shelter_id": "shelter-001",
+      "shelter_name": "CUPA",
+      "adoption_fee": "Rs. 500",
+      "available_since": "2023-06-10",
+      "ideal_home": "Quiet apartment or low-activity home",
+      "urgent": true,
+      "urgent_reason": "Long-term shelter resident, needs loving home"
+    },
+    {
+      "id": "pet-001",
+      "type": "adoptable_pet",
+      "name": "Bruno",
+      "description": "Calm and gentle indie dog. House-trained, great with kids, and very loyal. Perfect for apartment-adjacent family living.",
+      "location": {
+        "lat": 12.9539,
+        "lon": 77.6354,
+        "address": null,
+        "area": "Sarjapura Road",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9539,
+          "lon": 77.6354
+        }
+      },
+      "contact": {
+        "phone": "+91-80-2658-5858",
+        "whatsapp": null,
+        "email": null,
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "animal_type": "dog",
+      "breed": "Indian Pariah (Indie)",
+      "age_years": 3.0,
+      "age_category": "adult",
+      "gender": "male",
+      "size": "medium",
+      "temperament": [
+        "calm",
+        "friendly",
+        "loyal",
+        "good_with_children"
+      ],
+      "medical_status": {
+        "vaccinated": true,
+        "sterilized": true,
+        "health": "excellent",
+        "special_needs": false
+      },
+      "shelter_id": "shelter-001",
+      "shelter_name": "CUPA",
+      "adoption_fee": "Rs. 1500",
+      "available_since": "2025-03-15",
+      "ideal_home": "Apartment or family home with regular walks",
+      "urgent": false,
+      "urgent_reason": null
+    },
+    {
+      "id": "pet-005",
+      "type": "adoptable_pet",
+      "name": "Lily",
+      "description": "Sweet and gentle Beagle that loves long walks and would thrive with an active family.",
+      "location": {
+        "lat": 13.0358,
+        "lon": 77.584,
+        "address": null,
+        "area": "Hennur",
+        "base": null,
+        "geo_point": {
+          "lat": 13.0358,
+          "lon": 77.584
+        }
+      },
+      "contact": {
+        "phone": "+91-80-2846-3982",
+        "whatsapp": null,
+        "email": null,
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "animal_type": "dog",
+      "breed": "Beagle",
+      "age_years": 4.0,
+      "age_category": "adult",
+      "gender": "female",
+      "size": "medium",
+      "temperament": [
+        "friendly",
+        "curious",
+        "gentle",
+        "social"
+      ],
+      "medical_status": {
+        "vaccinated": true,
+        "sterilized": true,
+        "health": "excellent",
+        "special_needs": false
+      },
+      "shelter_id": "shelter-002",
+      "shelter_name": "Charlie's Animal Rescue Centre",
+      "adoption_fee": "Rs. 2500",
+      "available_since": "2025-03-10",
+      "ideal_home": "Active family with time for training",
+      "urgent": false,
+      "urgent_reason": null
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "veterinary_clinics": [
+    {
+      "id": "vet-001",
+      "type": "veterinary_clinic",
+      "name": "",
+      "description": "",
+      "location": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "geo_point": {
+          "lat": 0.0,
+          "lon": 0.0
+        },
+        "address": "",
+        "area": ""
+      },
+      "contact": {
+        "phone": "+91-XX-XXXX-XXXX",
+        "whatsapp": "",
+        "email": ""
+      },
+      "hours": "",
+      "services": [],
+      "emergency_available": false,
+      "rating": 0.0,
+      "source": "manual",
+      "verified": true
+    }
+  ],
+  "adoptable_pets": [
+    {
+      "id": "pet-001",
+      "type": "adoptable_pet",
+      "name": "",
+      "animal_type": "dog",
+      "breed": "",
+      "age_years": 0,
+      "age_category": "adult",
+      "gender": "male",
+      "size": "medium",
+      "description": "",
+      "temperament": [],
+      "medical_status": {
+        "vaccinated": true,
+        "sterilized": true,
+        "health": "excellent",
+        "special_needs": false
+      },
+      "shelter_id": "shelter-001",
+      "shelter_name": "",
+      "location": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "geo_point": {
+          "lat": 0.0,
+          "lon": 0.0
+        },
+        "area": ""
+      },
+      "contact": {
+        "phone": "+91-XX-XXXX-XXXX"
+      },
+      "urgent": false,
+      "source": "manual",
+      "verified": true
+    }
+  ],
+  "animal_shelters": [
+    {
+      "id": "shelter-001",
+      "type": "animal_shelter",
+      "name": "",
+      "description": "",
+      "location": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "geo_point": {
+          "lat": 0.0,
+          "lon": 0.0
+        },
+        "address": "",
+        "area": ""
+      },
+      "contact": {
+        "phone": "",
+        "email": "",
+        "website": ""
+      },
+      "capacity": "",
+      "services": [],
+      "current_urgent_needs": [],
+      "source": "manual",
+      "verified": true
+    }
+  ],
+  "rescue_volunteers": [
+    {
+      "id": "rescuer-001",
+      "type": "rescue_volunteer",
+      "name": "",
+      "description": "",
+      "service_areas": [],
+      "location": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "geo_point": {
+          "lat": 0.0,
+          "lon": 0.0
+        },
+        "base": "",
+        "area": ""
+      },
+      "contact": {
+        "phone": "",
+        "whatsapp": ""
+      },
+      "availability": "",
+      "specialization": "",
+      "response_time": "",
+      "equipment": [],
+      "source": "manual",
+      "verified": true
+    }
+  ],
+  "emergency_resources": [
+    {
+      "id": "resource-001",
+      "type": "emergency_resource",
+      "name": "",
+      "description": "",
+      "location": {
+        "lat": 0.0,
+        "lon": 0.0,
+        "geo_point": {
+          "lat": 0.0,
+          "lon": 0.0
+        },
+        "area": ""
+      },
+      "contact": {
+        "helpline": "",
+        "whatsapp": ""
+      },
+      "services": [],
+      "coverage": "",
+      "hours": "",
+      "response_time": "",
+      "source": "manual",
+      "verified": true
+    }
+  ]
+}

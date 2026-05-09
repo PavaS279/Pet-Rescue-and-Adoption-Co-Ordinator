@@ -1,0 +1,1 @@
+"""Pet rescue backend package."""

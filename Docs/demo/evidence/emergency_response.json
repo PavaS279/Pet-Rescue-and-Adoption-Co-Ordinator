@@ -1,0 +1,128 @@
+{
+  "session_id": "147f99ec-596b-4bf9-9c90-227aa6e25daa",
+  "flow": "emergency",
+  "response": "Emergency Rescue Summary for Bengaluru (Koramangala Area):\n\nImmediate Next Steps:\n1. Contact Primary Emergency Resources:\n- CUPA Emergency Helpline: 080-2658-5858 (24x7)\n   WhatsApp: +91-99000-25155\n- Karnataka SPCA Ambulance: 099001-10101\n\n2. Nearest Veterinary Emergency Clinics:\n- Cessna Lifeline Veterinary Hospital\n   Phone: +91-80-4151-5555\n   Address: 16th Main Rd, Koramangala 6th Block\n   24x7 Emergency Services, Ambulance Available\n\n- KARUNA Animal Hospital\n   Phone: +91-80-2520-5050\n   Address: 100 Feet Road, Indiranagar\n   24x7 Emergency Services\n\n3. Local Rescue Volunteer:\n- Priya Sharma (Street Dog Rescue)\n   Phone: +91-98450-12345\n   Service Areas: Koramangala, HSR Layout\n   Response Time: 30-60 minutes\n   Specialization: Street dog rescue, trauma cases\n\nRecommended Action:\n- Call CUPA Helpline first for immediate guidance\n- If animal is critically injured, contact",
+  "clinics": [
+    {
+      "id": "vet-001",
+      "type": "veterinary_clinic",
+      "name": "Cessna Lifeline Veterinary Hospital",
+      "description": "24x7 emergency veterinary hospital with ambulance service, surgical facilities, and ICU. Expert in trauma care and critical cases.",
+      "location": {
+        "lat": 12.9352,
+        "lon": 77.6245,
+        "address": "16th Main Rd, Koramangala 6th Block, Bengaluru, Karnataka 560095",
+        "area": "Koramangala",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9352,
+          "lon": 77.6245
+        }
+      },
+      "contact": {
+        "phone": "+91-80-4151-5555",
+        "whatsapp": "+91-98860-12345",
+        "email": "emergency@cessnalifeline.com",
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "hours": "24x7",
+      "services": [
+        "emergency",
+        "surgery",
+        "icu",
+        "ambulance",
+        "imaging"
+      ],
+      "emergency_available": true,
+      "languages": [
+        "English",
+        "Kannada",
+        "Hindi"
+      ],
+      "rating": 4.7,
+      "specialization": null
+    },
+    {
+      "id": "vet-003",
+      "type": "veterinary_clinic",
+      "name": "Whiskers N Paws Veterinary Clinic",
+      "description": "Specialized in small animals and exotic pets with emergency care available on call.",
+      "location": {
+        "lat": 12.9081,
+        "lon": 77.5858,
+        "address": "24th Main, JP Nagar 2nd Phase, Bengaluru, Karnataka 560078",
+        "area": "JP Nagar",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9081,
+          "lon": 77.5858
+        }
+      },
+      "contact": {
+        "phone": "+91-80-2659-8877",
+        "whatsapp": "+91-97400-11223",
+        "email": null,
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "hours": "9 AM - 9 PM, Emergency on-call",
+      "services": [
+        "general_care",
+        "emergency",
+        "grooming",
+        "boarding"
+      ],
+      "emergency_available": true,
+      "languages": [
+        "English",
+        "Kannada"
+      ],
+      "rating": 4.3,
+      "specialization": null
+    },
+    {
+      "id": "vet-002",
+      "type": "veterinary_clinic",
+      "name": "KARUNA Animal Hospital",
+      "description": "Comprehensive veterinary care with focus on preventive medicine. 24x7 emergency services with modern diagnostics.",
+      "location": {
+        "lat": 12.9716,
+        "lon": 77.5946,
+        "address": "100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038",
+        "area": "Indiranagar",
+        "base": null,
+        "geo_point": {
+          "lat": 12.9716,
+          "lon": 77.5946
+        }
+      },
+      "contact": {
+        "phone": "+91-80-2520-5050",
+        "whatsapp": "+91-99860-54321",
+        "email": "care@karunavet.in",
+        "website": null,
+        "helpline": null,
+        "emergency": null
+      },
+      "hours": "24x7",
+      "services": [
+        "emergency",
+        "preventive_care",
+        "vaccination",
+        "surgery",
+        "dental"
+      ],
+      "emergency_available": true,
+      "languages": [
+        "English",
+        "Kannada",
+        "Tamil"
+      ],
+      "rating": 4.5,
+      "specialization": null
+    }
+  ]
+}

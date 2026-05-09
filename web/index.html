@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bengaluru Pet Rescue Coordinator</title>
+  <style>
+    :root {
+      --bg: #f3eee3;
+      --panel: #fffdf7;
+      --ink: #1f1a14;
+      --muted: #6a5d4b;
+      --line: #ddcfbc;
+      --brand: #0d7a69;
+      --brand-dark: #085f52;
+      --accent: #e8f6f2;
+      --danger: #9b2c2c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 0% 0%, #fff7df 0%, transparent 40%),
+        radial-gradient(circle at 100% 100%, #e8f7ef 0%, transparent 38%),
+        var(--bg);
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 14px 24px;
+    }
+    .head {
+      margin-bottom: 12px;
+    }
+    .head h1 {
+      margin: 0;
+      font-size: clamp(24px, 4vw, 40px);
+      letter-spacing: 0.2px;
+    }
+    .head p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .layout {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 280px 1fr 320px;
+    }
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel);
+      box-shadow: 0 8px 20px rgba(0,0,0,.05);
+      overflow: hidden;
+    }
+    .section {
+      padding: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section:last-child { border-bottom: 0; }
+    .label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .3px;
+      text-transform: uppercase;
+      color: #0b5d4f;
+      background: var(--accent);
+      border: 1px solid #c0e4db;
+      border-radius: 999px;
+      padding: 4px 8px;
+      margin-bottom: 8px;
+    }
+    .title-sm {
+      margin: 0 0 8px;
+      font-size: 14px;
+    }
+    .quick {
+      width: 100%;
+      text-align: left;
+      margin-bottom: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 9px 10px;
+      cursor: pointer;
+      transition: .16s ease;
+      font-size: 13px;
+    }
+    .quick:hover {
+      border-color: #bcae98;
+      transform: translateY(-1px);
+    }
+    .demo-run {
+      background: linear-gradient(180deg, var(--brand) 0, var(--brand-dark) 100%);
+      color: #fff;
+      border: 0;
+      font-weight: 700;
+    }
+    .chat {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      min-height: 74vh;
+    }
+    .chat-head {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .status {
+      color: var(--muted);
+    }
+    .msgs {
+      padding: 12px;
+      overflow: auto;
+      display: grid;
+      gap: 10px;
+      align-content: start;
+      background: linear-gradient(180deg, #fff9ec, #fffcf5 30%, #fffdf7);
+    }
+    .m {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 11px;
+      line-height: 1.45;
+      font-size: 14px;
+      white-space: pre-wrap;
+    }
+    .m.user {
+      margin-left: 75px;
+      background: #ecf8f4;
+      border-color: #cae6de;
+    }
+    .m.bot {
+      margin-right: 75px;
+      background: #fff;
+    }
+    .composer {
+      padding: 10px;
+      border-top: 1px solid var(--line);
+      background: #fffdf8;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 52px;
+      max-height: 170px;
+      border: 1px solid #c8bba5;
+      border-radius: 10px;
+      padding: 8px 10px;
+      font: inherit;
+    }
+    .send {
+      border: 0;
+      border-radius: 10px;
+      min-width: 100px;
+      padding: 0 14px;
+      color: #fff;
+      font-weight: 700;
+      background: linear-gradient(180deg, var(--brand) 0, var(--brand-dark) 100%);
+      cursor: pointer;
+    }
+    .error {
+      color: var(--danger);
+      font-size: 12px;
+      margin-top: 6px;
+    }
+    .cards {
+      padding: 10px;
+      max-height: 44vh;
+      overflow: auto;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+      padding: 10px;
+      margin-bottom: 8px;
+    }
+    .card h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .link-btn {
+      text-decoration: none;
+      border: 1px solid var(--line);
+      background: #fffdf7;
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 12px;
+      color: var(--ink);
+    }
+    .map-wrap {
+      padding: 10px;
+    }
+    .map-frame {
+      width: 100%;
+      height: 250px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #f9f6ef;
+    }
+    .empty {
+      color: var(--muted);
+      font-size: 12px;
+      padding: 3px 2px;
+    }
+    @media (max-width: 1100px) {
+      .layout { grid-template-columns: 1fr; }
+      .chat { min-height: 62vh; }
+      .m.user { margin-left: 25px; }
+      .m.bot { margin-right: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="head">
+      <h1>Bengaluru Pet Rescue Coordinator</h1>
+      <p>End-to-end rescue and adoption assistant with live Elasticsearch + Bedrock responses.</p>
+    </section>
+    <section class="layout">
+      <aside class="panel">
+        <div class="section">
+          <span class="label" id="modeChip">Mode: checking</span>
+          <h3 class="title-sm">Quick Queries</h3>
+          <button class="quick" data-q="I found an injured dog near Koramangala">Emergency near Koramangala</button>
+          <button class="quick" data-q="There's an injured cat at coordinates 12.9716, 77.5946">Emergency with coordinates</button>
+          <button class="quick" data-q="I want a calm, medium-sized dog for my apartment. I work from home.">Adoption match</button>
+          <button class="quick" data-q="Are there any pets that need urgent homes?">Urgent adoptions</button>
+          <button class="quick" data-q="Which shelter needs urgent help?">Shelter resources</button>
+        </div>
+        <div class="section">
+          <h3 class="title-sm">One-Click Demo Mode</h3>
+          <button class="quick demo-run" id="runFullDemo">Run 4-turn demo pitch</button>
+          <p class="empty">Runs emergency flow, follow-up, adoption switch, and first-dog follow-up automatically.</p>
+        </div>
+      </aside>
+
+      <section class="panel chat">
+        <header class="chat-head">
+          <strong>Live Assistant</strong>
+          <span class="status" id="status">Session ready</span>
+        </header>
+        <div class="msgs" id="msgs"></div>
+        <div class="composer">
+          <div>
+            <textarea id="message" placeholder="Type your message..."></textarea>
+            <div class="error" id="error"></div>
+          </div>
+          <button class="send" id="sendBtn">Send</button>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <div class="section">
+          <h3 class="title-sm">Top Results</h3>
+          <div class="empty" id="cardsHint">Run a query to view clinics or pet matches.</div>
+          <div class="cards" id="cards"></div>
+        </div>
+        <div class="section">
+          <h3 class="title-sm">Map View</h3>
+          <div class="map-wrap">
+            <iframe id="mapFrame" class="map-frame" title="Map preview" loading="lazy"></iframe>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script>
+    const msgsEl = document.getElementById("msgs");
+    const inputEl = document.getElementById("message");
+    const sendBtn = document.getElementById("sendBtn");
+    const statusEl = document.getElementById("status");
+    const errEl = document.getElementById("error");
+    const modeChip = document.getElementById("modeChip");
+    const cardsEl = document.getElementById("cards");
+    const cardsHintEl = document.getElementById("cardsHint");
+    const mapFrameEl = document.getElementById("mapFrame");
+    const runFullDemoBtn = document.getElementById("runFullDemo");
+
+    let sessionId = null;
+    let busy = false;
+
+    function setMap(lat, lon, label) {
+      if (typeof lat !== "number" || typeof lon !== "number") return;
+      const q = encodeURIComponent(`${lat},${lon} (${label || "Location"})`);
+      mapFrameEl.src = `https://maps.google.com/maps?q=${q}&z=14&output=embed`;
+    }
+
+    function addMsg(text, kind) {
+      const div = document.createElement("div");
+      div.className = `m ${kind}`;
+      div.textContent = text;
+      msgsEl.appendChild(div);
+      msgsEl.scrollTop = msgsEl.scrollHeight;
+    }
+
+    function safePhone(contact) {
+      if (!contact) return "";
+      if (typeof contact === "string") return contact;
+      return contact.phone || contact.helpline || contact.emergency || "";
+    }
+
+    function renderCards(data) {
+      cardsEl.innerHTML = "";
+      const clinics = Array.isArray(data.clinics) ? data.clinics : [];
+      const pets = Array.isArray(data.pets) ? data.pets : [];
+
+      if (!clinics.length && !pets.length) {
+        cardsHintEl.style.display = "block";
+        return;
+      }
+      cardsHintEl.style.display = "none";
+
+      clinics.slice(0, 3).forEach((c) => {
+        const location = c.location || {};
+        const contact = c.contact || {};
+        const phone = safePhone(contact);
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = `
+          <h4>${c.name || "Clinic"}</h4>
+          <div class="meta">${location.area || "Bengaluru"} ${c.hours ? "| " + c.hours : ""}</div>
+          <div>${c.description || ""}</div>
+          <div class="cta-row">
+            ${phone ? `<a class="link-btn" href="tel:${phone}">Call ${phone}</a>` : ""}
+            <button class="link-btn" data-lat="${location.lat || ""}" data-lon="${location.lon || ""}" data-label="${c.name || "Clinic"}">View map</button>
+          </div>
+        `;
+        cardsEl.appendChild(card);
+      });
+
+      pets.slice(0, 3).forEach((p) => {
+        const location = p.location || {};
+        const contact = p.contact || {};
+        const phone = safePhone(contact);
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = `
+          <h4>${p.name || "Pet"} (${p.animal_type || "pet"})</h4>
+          <div class="meta">${p.breed || ""} ${p.age_years ? "| " + p.age_years + " yrs" : ""} ${p.size ? "| " + p.size : ""}</div>
+          <div>${p.description || ""}</div>
+          <div class="meta">${p.shelter_name || ""}${location.area ? " | " + location.area : ""}</div>
+          <div class="cta-row">
+            ${phone ? `<a class="link-btn" href="tel:${phone}">Call ${phone}</a>` : ""}
+            <button class="link-btn" data-lat="${location.lat || ""}" data-lon="${location.lon || ""}" data-label="${p.name || "Pet"}">View map</button>
+          </div>
+        `;
+        cardsEl.appendChild(card);
+      });
+
+      cardsEl.querySelectorAll("button[data-lat]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const lat = Number(btn.getAttribute("data-lat"));
+          const lon = Number(btn.getAttribute("data-lon"));
+          const label = btn.getAttribute("data-label") || "Location";
+          if (!Number.isNaN(lat) && !Number.isNaN(lon)) {
+            setMap(lat, lon, label);
+          }
+        });
+      });
+    }
+
+    async function checkHealth() {
+      try {
+        const r = await fetch("/health");
+        const j = await r.json();
+        modeChip.textContent = `Mode: ${j.mode}`;
+      } catch {
+        modeChip.textContent = "Mode: unavailable";
+      }
+    }
+
+    async function sendMessage(message) {
+      if (busy) return;
+      busy = true;
+      errEl.textContent = "";
+      statusEl.textContent = "Thinking...";
+      addMsg(message, "user");
+      try {
+        const r = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message, session_id: sessionId })
+        });
+        if (!r.ok) {
+          errEl.textContent = `Request failed (${r.status})`;
+          statusEl.textContent = "Request failed";
+          busy = false;
+          return;
+        }
+        const data = await r.json();
+        sessionId = data.session_id || sessionId;
+        addMsg(data.response || "No response", "bot");
+        statusEl.textContent = `Flow: ${data.flow || "unknown"}`;
+        renderCards(data);
+
+        if (Array.isArray(data.clinics) && data.clinics.length && data.clinics[0].location) {
+          setMap(Number(data.clinics[0].location.lat), Number(data.clinics[0].location.lon), data.clinics[0].name || "Clinic");
+        } else if (Array.isArray(data.pets) && data.pets.length && data.pets[0].location) {
+          setMap(Number(data.pets[0].location.lat), Number(data.pets[0].location.lon), data.pets[0].name || "Pet");
+        }
+      } catch {
+        errEl.textContent = "Network error. Check if server is running.";
+        statusEl.textContent = "Offline";
+      } finally {
+        busy = false;
+      }
+    }
+
+    function sleep(ms) {
+      return new Promise((resolve) => setTimeout(resolve, ms));
+    }
+
+    async function runFullDemo() {
+      const steps = [
+        "I found an injured dog near Indiranagar",
+        "What about the first one, are they open now?",
+        "Can you also help me find a calm dog to adopt? I live in an apartment.",
+        "Tell me more about the first dog"
+      ];
+      statusEl.textContent = "Running demo mode...";
+      for (const step of steps) {
+        await sendMessage(step);
+        await sleep(650);
+      }
+      statusEl.textContent = "Demo mode completed";
+    }
+
+    sendBtn.addEventListener("click", async () => {
+      const message = inputEl.value.trim();
+      if (!message) return;
+      inputEl.value = "";
+      await sendMessage(message);
+    });
+
+    inputEl.addEventListener("keydown", async (e) => {
+      if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        sendBtn.click();
+      }
+    });
+
+    document.querySelectorAll(".quick[data-q]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const q = btn.getAttribute("data-q");
+        if (q) await sendMessage(q);
+      });
+    });
+
+    runFullDemoBtn.addEventListener("click", runFullDemo);
+
+    addMsg("Hello. I can help with emergency vet search, adoption matching, and shelter resources.", "bot");
+    setMap(12.9716, 77.5946, "Bengaluru");
+    checkHealth();
+  </script>
+</body>
+</html>
