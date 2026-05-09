@@ -74,28 +74,42 @@ class RescueCoordinatorService:
         volunteers = self.repository.find_rescuers(request.location_area)
         resources = self.repository.get_emergency_resources(limit=3)
 
-        lines = [
-            "Act quickly: call the nearest 24x7 clinic first, keep the animal warm, and avoid moving it roughly if there may be fractures.",
-        ]
+        lines = []
         if clinics:
+            lines.append(
+                "Act quickly: call the nearest 24x7 clinic first, keep the animal warm, and avoid moving it roughly if there may be fractures."
+            )
             closest = clinics[0]
             lines.append(
                 f"Closest emergency option: {closest.name} in {closest.location.area if closest.location else 'Bengaluru'}."
+            )
+        else:
+            lines.append(
+                "I could not find nearby clinics in the currently indexed dataset for this location."
+            )
+            lines.append(
+                "Please call a local emergency vet immediately and share coordinates; I can keep assisting step-by-step."
+            )
+            lines.append(
+                "Current dataset coverage is strongest for Bengaluru and can be expanded to other cities."
             )
         if resources:
             lines.append(f"Backup helpline: {resources[0].name}.")
 
         fallback = " ".join(lines)
-        prompt = self._prompt(
-            "Summarize these Bengaluru emergency rescue search results with immediate next steps.",
-            {
-                "request": request.model_dump(),
-                "clinics": [item.model_dump() for item in clinics],
-                "volunteers": [item.model_dump() for item in volunteers],
-                "resources": [item.model_dump() for item in resources],
-            },
-        )
-        summary = self.narrator.summarize(prompt, fallback)
+        if not clinics:
+            summary = fallback
+        else:
+            prompt = self._prompt(
+                "Summarize these emergency rescue search results with immediate next steps.",
+                {
+                    "request": request.model_dump(),
+                    "clinics": [item.model_dump() for item in clinics],
+                    "volunteers": [item.model_dump() for item in volunteers],
+                    "resources": [item.model_dump() for item in resources],
+                },
+            )
+            summary = self.narrator.summarize(prompt, fallback)
         return EmergencyResult(clinics=clinics, volunteers=volunteers, resources=resources, summary=summary)
 
     def handle_adoption(self, request: AdoptionRequest) -> AdoptionResult:

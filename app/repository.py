@@ -32,6 +32,8 @@ AREA_COORDINATES: dict[str, tuple[float, float]] = {
     "hennur": (13.0358, 77.5840),
     "sarjapura road": (12.9539, 77.6354),
     "sadashiva nagar": (13.0189, 77.5653),
+    "rajajinagar": (12.9915, 77.5543),
+    "rr nagar": (12.9276, 77.5150),
 }
 
 

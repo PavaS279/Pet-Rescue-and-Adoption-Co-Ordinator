@@ -28,9 +28,9 @@
         var(--bg);
     }
     .wrap {
-      max-width: 1200px;
+      max-width: 1500px;
       margin: 0 auto;
-      padding: 18px 14px 24px;
+      padding: 18px 18px 24px;
     }
     .head {
       margin-bottom: 12px;
@@ -48,7 +48,8 @@
     .layout {
       display: grid;
       gap: 12px;
-      grid-template-columns: 280px 1fr 320px;
+      grid-template-columns: minmax(260px, 300px) minmax(640px, 1.5fr) minmax(300px, 360px);
+      align-items: stretch;
     }
     .panel {
       border: 1px solid var(--line);
@@ -105,7 +106,9 @@
     .chat {
       display: grid;
       grid-template-rows: auto 1fr auto;
-      min-height: 74vh;
+      height: 76vh;
+      min-height: 76vh;
+      overflow: hidden;
     }
     .chat-head {
       padding: 11px 12px;
@@ -113,7 +116,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 13px;
+      font-size: 14px;
     }
     .status {
       color: var(--muted);
@@ -121,6 +124,7 @@
     .msgs {
       padding: 12px;
       overflow: auto;
+      min-height: 0;
       display: grid;
       gap: 10px;
       align-content: start;
@@ -150,23 +154,28 @@
       display: grid;
       grid-template-columns: 1fr auto;
       gap: 10px;
+      align-items: end;
     }
     textarea {
+      width: 100%;
       resize: vertical;
-      min-height: 52px;
-      max-height: 170px;
+      min-height: 64px;
+      max-height: 180px;
       border: 1px solid #c8bba5;
       border-radius: 10px;
-      padding: 8px 10px;
+      padding: 10px 12px;
       font: inherit;
+      font-size: 16px;
     }
     .send {
       border: 0;
       border-radius: 10px;
-      min-width: 100px;
-      padding: 0 14px;
+      min-width: 124px;
+      height: 64px;
+      padding: 0 18px;
       color: #fff;
       font-weight: 700;
+      font-size: 20px;
       background: linear-gradient(180deg, var(--brand) 0, var(--brand-dark) 100%);
       cursor: pointer;
     }
@@ -177,7 +186,7 @@
     }
     .cards {
       padding: 10px;
-      max-height: 44vh;
+      max-height: 34vh;
       overflow: auto;
     }
     .card {
@@ -226,11 +235,16 @@
       font-size: 12px;
       padding: 3px 2px;
     }
+    @media (max-width: 1300px) {
+      .layout { grid-template-columns: minmax(240px, 280px) 1fr minmax(280px, 320px); }
+      .chat { height: 72vh; min-height: 72vh; }
+    }
     @media (max-width: 1100px) {
       .layout { grid-template-columns: 1fr; }
-      .chat { min-height: 62vh; }
+      .chat { height: 68vh; min-height: 68vh; }
       .m.user { margin-left: 25px; }
       .m.bot { margin-right: 25px; }
+      .send { height: 56px; font-size: 18px; min-width: 108px; }
     }
   </style>
 </head>
@@ -465,9 +479,13 @@
     });
 
     document.querySelectorAll(".quick[data-q]").forEach((btn) => {
-      btn.addEventListener("click", async () => {
+      btn.addEventListener("click", () => {
         const q = btn.getAttribute("data-q");
-        if (q) await sendMessage(q);
+        if (!q) return;
+        inputEl.value = q;
+        inputEl.focus();
+        inputEl.setSelectionRange(inputEl.value.length, inputEl.value.length);
+        statusEl.textContent = "Draft loaded from quick query";
       });
     });
 

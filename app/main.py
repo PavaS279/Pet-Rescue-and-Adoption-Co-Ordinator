@@ -59,7 +59,14 @@ def create_app() -> FastAPI:
 
     @app.post("/api/chat")
     def chat_message(request: ChatRequest):
-        return chat.handle_message(request.message, request.session_id)
+        payload = chat.handle_message(request.message, request.session_id)
+        payload["meta"] = {
+            "app_mode": settings.app_mode,
+            "uses_elasticsearch": settings.app_mode.lower() == "elasticsearch",
+            "bedrock_summaries_enabled": settings.enable_bedrock_summaries,
+            "bedrock_model_id": settings.bedrock_model_id if settings.enable_bedrock_summaries else None,
+        }
+        return payload
 
     return app
 
